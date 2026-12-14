@@ -6,7 +6,7 @@ require (
 	github.com/andrewheberle/opener v1.0.2
 	github.com/andrewheberle/simplecommand v0.8.0
 	github.com/bep/simplecobra v0.8.0
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 	golang.org/x/oauth2 v0.37.0
 )
 
